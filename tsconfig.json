@@ -1,0 +1,22 @@
+{
+  "compilerOptions": {
+    "target": "ES2020",
+    "module": "ESNext",
+    "rootDir": "./lib",
+    "outDir": "./types",
+    "moduleResolution": "bundler",
+    "jsx": "preserve",
+    "types": [ "@vue/runtime-dom", "vite/client" ],
+    "declaration": true,
+    "emitDeclarationOnly": true,
+    "verbatimModuleSyntax": true,
+    "esModuleInterop": true,
+    "forceConsistentCasingInFileNames": true,
+    "strict": true,
+    "strictNullChecks": false,
+    "skipLibCheck": true,
+    "resolveJsonModule": true,
+    "isolatedModules": true
+  },
+  "include": [ "lib/**/*.ts", "lib/**/*.vue" ]
+}

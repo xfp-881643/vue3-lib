@@ -1,0 +1,33 @@
+{
+  "name": "vue3",
+  "description": "",
+  "version": "0.0.0",
+  "author": "test <mail@domain.com>",
+  "private": false,
+  "license": "MIT",
+  "files": [ "dist", "types" ],
+  "main": "./dist/vue3.umd.js",
+  "module": "./dist/vue3.mjs",
+  "types": "./types/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/vue3.mjs",
+      "require": "./dist/vue3.umd.js",
+      "types": "./types/index.d.ts"
+    }
+  },
+  "scripts": {
+    "dev": "vite",
+    "preview": "vite preview",
+    "build": "vite build --mode lib",
+    "build:demo": "vite build"
+  },
+  "dependencies": {
+    "vite": "^8.0.10",
+    "vue": "^3.5.33"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^6.0.6",
+    "typescript": "^6.0.3"
+  }
+}
